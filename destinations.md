@@ -1,11 +1,11 @@
 ---
-layout: default
-title: Destination Guides for Students from Bangladesh
-description: Eleven study-abroad destination guides written for students from Bangladesh: Australia, Canada, China, Cyprus, Germany, Japan, Malaysia, Malta, Turkey, the UK and the USA.
-hero_title: Destination guides
-hero_sub: One guide per country, each written for students applying from Bangladesh.
-hero_btn_text: Check the cost of your plan
-hero_btn_url: https://admissionarena.com/tools/cost-of-studying-abroad-calculator
+layout: "default"
+title: "Destination Guides for Students from Bangladesh"
+description: "Eleven study-abroad destination guides written for students from Bangladesh: Australia, Canada, China, Cyprus, Germany, Japan, Malaysia, Malta, Turkey, the UK and the USA."
+hero_title: "Destination guides"
+hero_sub: "One guide per country, each written for students applying from Bangladesh."
+hero_btn_text: "Check the cost of your plan"
+hero_btn_url: "https://admissionarena.com/tools/cost-of-studying-abroad-calculator"
 ---
 
 Volatile figures (fees, funds, work rules) are tied to official sources on the main site and marked with the date they were last checked, so open the guide for the current numbers rather than relying on a summary here.

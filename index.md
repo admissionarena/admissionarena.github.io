@@ -1,11 +1,11 @@
 ---
-layout: default
-title: Study Abroad Resource Hub
-description: The open resource hub of AdmissionArena: planning tools, IELTS practice, visa interview practice and guides for 11 destinations. Bangladesh-first, in English and Bangla.
-hero_title: Plan, prepare and get visa-ready abroad
-hero_sub: The open resource hub of AdmissionArena, a study-abroad platform for international students. Bangladesh-first, in English and Bangla.
-hero_btn_text: Explore the planning tools
-hero_btn_url: /tools.html
+layout: "default"
+title: "Study Abroad Resource Hub"
+description: "The open resource hub of AdmissionArena: planning tools, IELTS practice, visa interview practice and guides for 11 destinations. Bangladesh-first, in English and Bangla."
+hero_title: "Plan, prepare and get visa-ready abroad"
+hero_sub: "The open resource hub of AdmissionArena, a study-abroad platform for international students. Bangladesh-first, in English and Bangla."
+hero_btn_text: "Explore the planning tools"
+hero_btn_url: "/tools.html"
 ---
 
 ## Where to start

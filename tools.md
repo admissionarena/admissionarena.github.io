@@ -1,11 +1,11 @@
 ---
-layout: default
-title: Study Abroad Planning Tools
-description: Calculators and checklists for study-abroad planning: admission chances, costs, loans, GPA conversion, scholarships and visa documents, from AdmissionArena.
-hero_title: Study abroad planning tools
-hero_sub: Calculators and checklists for every stage of an application. Each result is an estimate to help you prepare, not a decision.
-hero_btn_text: Browse all tools
-hero_btn_url: https://admissionarena.com/tools
+layout: "default"
+title: "Study Abroad Planning Tools"
+description: "Calculators and checklists for study-abroad planning: admission chances, costs, loans, GPA conversion, scholarships and visa documents, from AdmissionArena."
+hero_title: "Study abroad planning tools"
+hero_sub: "Calculators and checklists for every stage of an application. Each result is an estimate to help you prepare, not a decision."
+hero_btn_text: "Browse all tools"
+hero_btn_url: "https://admissionarena.com/tools"
 ---
 
 ## Before you apply

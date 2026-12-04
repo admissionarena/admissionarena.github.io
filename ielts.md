@@ -1,11 +1,11 @@
 ---
-layout: default
-title: IELTS Preparation Hub
-description: IELTS band score calculator, practice for Writing, Reading, Listening and Speaking, and guides to each task type, from AdmissionArena.
-hero_title: IELTS preparation hub
-hero_sub: Calculate your band, practise each skill and fix your weakest section first.
-hero_btn_text: Open IELTS practice
-hero_btn_url: https://admissionarena.com/ielts
+layout: "default"
+title: "IELTS Preparation Hub"
+description: "IELTS band score calculator, practice for Writing, Reading, Listening and Speaking, and guides to each task type, from AdmissionArena."
+hero_title: "IELTS preparation hub"
+hero_sub: "Calculate your band, practise each skill and fix your weakest section first."
+hero_btn_text: "Open IELTS practice"
+hero_btn_url: "https://admissionarena.com/ielts"
 ---
 
 IELTS scores each of four skills (Listening, Reading, Writing, Speaking) from 0 to 9 in half-band steps. The overall band is the average of the four, rounded to the nearest half band, and many universities also set a minimum for each skill. Preparation has two jobs: raise the weakest skill, and know exactly which number your target university reads.

@@ -1,11 +1,11 @@
 ---
-layout: default
-title: Student Visa Interview Preparation
-description: Prepare for a student visa interview: common questions for the US F-1, UK and Australia, a document checklist and mock interview practice from AdmissionArena.
-hero_title: Student visa interview preparation
-hero_sub: Be clear and consistent about your real plan. Practise out loud, organise your documents, and know what officers commonly ask.
-hero_btn_text: Try Visa Prep
-hero_btn_url: https://admissionarena.com/visa-prep
+layout: "default"
+title: "Student Visa Interview Preparation"
+description: "Prepare for a student visa interview: common questions for the US F-1, UK and Australia, a document checklist and mock interview practice from AdmissionArena."
+hero_title: "Student visa interview preparation"
+hero_sub: "Be clear and consistent about your real plan. Practise out loud, organise your documents, and know what officers commonly ask."
+hero_btn_text: "Try Visa Prep"
+hero_btn_url: "https://admissionarena.com/visa-prep"
 ---
 
 A visa interview is short, and officers decide on what they hear and see in that time. Most refusals are not about one wrong word; they come from answers that are vague, rehearsed, inconsistent with the documents, or unclear about study plans, funding or plans after the course.
