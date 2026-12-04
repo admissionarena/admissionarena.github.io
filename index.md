@@ -37,4 +37,4 @@ We built the platform ourselves, so everything linked here is ours. Figures that
 
 ## Find us elsewhere
 
-The main site is [admissionarena.com](https://admissionarena.com). For technical write-ups, see our posts on [DEV](https://dev.to/admissionarena) and [Medium](https://medium.com/@admissionarena), and our profiles on [Product Hunt](https://www.producthunt.com/@admissionarena) and [GitHub](https://github.com/admissionarena).
+The main site is [admissionarena.com](https://admissionarena.com). For technical write-ups, see our posts on [DEV](https://dev.to/admissionarena) and [Medium](https://medium.com/@admissionarena), our [study abroad guides blog](https://admissionarenaguides.wordpress.com), and our profiles on [Product Hunt](https://www.producthunt.com/@admissionarena), [Peerlist](https://peerlist.io/admissionarena) and [GitHub](https://github.com/admissionarena).
