@@ -1,9 +1,9 @@
 ---
 layout: "default"
 title: "Study Abroad Resource Hub"
-description: "The open resource hub of AdmissionArena: planning tools, IELTS practice, visa interview practice and guides for 11 destinations. Bangladesh-first, in English and Bangla."
+description: "The open resource hub of AdmissionArena: planning tools, IELTS practice, visa interview practice and guides for 11 destinations. Available worldwide, in English and Bangla."
 hero_title: "Plan, prepare and get visa-ready abroad"
-hero_sub: "The open resource hub of AdmissionArena, a study-abroad platform for international students. Bangladesh-first, in English and Bangla."
+hero_sub: "The open resource hub of AdmissionArena, a study-abroad platform for international students. Available worldwide, in English and Bangla."
 hero_btn_text: "Explore the planning tools"
 hero_btn_url: "/tools.html"
 ---
@@ -15,7 +15,7 @@ hero_btn_url: "/tools.html"
 <a class="tile g" href="https://admissionarena.com/tools/cost-of-studying-abroad-calculator"><b>What will it really cost?</b><span>Tuition, living costs and visa funds, shown as labelled estimates.</span></a>
 <a class="tile a" href="ielts.html"><b>How do I prepare for IELTS?</b><span>Score calculators, practice by skill and guides to each task.</span></a>
 <a class="tile" href="visa-prep.html"><b>How do I prepare for the visa interview?</b><span>Mock interview practice and the questions officers commonly ask.</span></a>
-<a class="tile g" href="destinations.html"><b>Which country should I look at?</b><span>Eleven destination guides written for students from Bangladesh.</span></a>
+<a class="tile g" href="destinations.html"><b>Which country should I look at?</b><span>Eleven destination guides, from Europe to Asia to North America.</span></a>
 <a class="tile a" href="tools.html"><b>Which tool do I need?</b><span>GPA conversion, loans, scholarships and document checklists.</span></a>
 </div>
 
@@ -25,7 +25,7 @@ We built the platform ourselves, so everything linked here is ours. Figures that
 
 1. **[IELTS](ielts.html)**: score calculators, practice by skill, and guides to each task type.
 2. **[Planning tools](tools.html)**: GPA conversion, cost, loans, scholarships and document checklists.
-3. **[Destination guides](destinations.html)**: eleven countries, written for students applying from Bangladesh.
+3. **[Destination guides](destinations.html)**: eleven countries, each with the key facts students need.
 4. **[Visa preparation](visa-prep.html)**: interview practice and the questions officers commonly ask.
 5. **Creators and partners**: if you teach or advise students, see the [Creator Partners programme](https://admissionarena.com/creators) and read its terms first.
 
