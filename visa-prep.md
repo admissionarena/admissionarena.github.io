@@ -1,24 +1,29 @@
 ---
+layout: default
 title: Student Visa Interview Preparation
+description: Prepare for a student visa interview: common questions for the US F-1, UK and Australia, a document checklist and mock interview practice from AdmissionArena.
+hero_title: Student visa interview preparation
+hero_sub: Be clear and consistent about your real plan. Practise out loud, organise your documents, and know what officers commonly ask.
+hero_btn_text: Try Visa Prep
+hero_btn_url: https://admissionarena.com/visa-prep
 ---
 
-# Student Visa Interview Preparation
-
-A visa interview is short, and officers decide on what they hear and see in that time. Most refusals are not about one wrong word; they come from answers that are vague, rehearsed, inconsistent with the documents, or unclear about study plans, funding or plans after the course. Good preparation is mostly about being clear and consistent about your own real plan.
+A visa interview is short, and officers decide on what they hear and see in that time. Most refusals are not about one wrong word; they come from answers that are vague, rehearsed, inconsistent with the documents, or unclear about study plans, funding or plans after the course.
 
 ## Read first
 
-- [F-1 visa interview questions](https://admissionarena.com/articles/f1-visa-interview-questions) (United States)
-- [UK credibility interview questions](https://admissionarena.com/articles/uk-credibility-interview-questions)
-- [Australia's genuine student requirement](https://admissionarena.com/articles/australia-genuine-student-requirement)
+<div class="tiles">
+<a class="tile" href="https://admissionarena.com/articles/f1-visa-interview-questions"><span class="flag">🇺🇸</span><b>F-1 interview questions</b><span>What US officers commonly ask, and how to answer clearly.</span></a>
+<a class="tile g" href="https://admissionarena.com/articles/uk-credibility-interview-questions"><span class="flag">🇬🇧</span><b>UK credibility interview</b><span>The questions behind the UK credibility check.</span></a>
+<a class="tile a" href="https://admissionarena.com/articles/australia-genuine-student-requirement"><span class="flag">🇦🇺</span><b>Australia's genuine student requirement</b><span>What the requirement is and how to show it.</span></a>
+</div>
 
-## Prepare your documents
+## Prepare and practise
 
-The [Student Visa Document Checklist](https://admissionarena.com/tools/student-visa-document-checklist) helps you organise what to bring. Your documents and your answers need to tell the same story, especially on funding.
-
-## Practise out loud
-
-[Visa Prep](https://admissionarena.com/visa-prep) offers mock interview sessions (US F-1, UK and Australia) so you can rehearse answering aloud and review where you hesitated. It is a rehearsal tool: it does not predict a result, and the officer's decision is theirs.
+<div class="tiles">
+<a class="tile" href="https://admissionarena.com/tools/student-visa-document-checklist"><b>Student Visa Document Checklist</b><span>Organise what to bring. Your documents and your answers need to tell the same story, especially on funding.</span></a>
+<a class="tile g" href="https://admissionarena.com/visa-prep"><b>Visa Prep mock interviews</b><span>Rehearse answering aloud for US F-1, UK and Australia, then review where you hesitated. A rehearsal tool, not a prediction.</span></a>
+</div>
 
 ## Habits that help
 

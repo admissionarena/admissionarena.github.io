@@ -1,25 +1,39 @@
 ---
+layout: default
 title: IELTS Preparation Hub
+description: IELTS band score calculator, practice for Writing, Reading, Listening and Speaking, and guides to each task type, from AdmissionArena.
+hero_title: IELTS preparation hub
+hero_sub: Calculate your band, practise each skill and fix your weakest section first.
+hero_btn_text: Open IELTS practice
+hero_btn_url: https://admissionarena.com/ielts
 ---
 
-# IELTS Preparation Hub
-
-IELTS scores each of four skills (Listening, Reading, Writing, Speaking) from 0 to 9 in half-band steps. The overall band is the average of the four, rounded to the nearest half band, and many universities also set a minimum for each skill. So preparation has two jobs: raise the weakest skill, and know exactly which number your target university reads.
+IELTS scores each of four skills (Listening, Reading, Writing, Speaking) from 0 to 9 in half-band steps. The overall band is the average of the four, rounded to the nearest half band, and many universities also set a minimum for each skill. Preparation has two jobs: raise the weakest skill, and know exactly which number your target university reads.
 
 ## Check your numbers
 
-- [IELTS Band Score Calculator](https://admissionarena.com/tools/ielts-band-score-calculator): enter four section scores and see the overall band, with the rounding rule applied.
-- [English Test Score Converter](https://admissionarena.com/tools/english-test-score-converter): approximate comparison between IELTS and other English tests. Comparisons are estimates; check what your university accepts.
-- [TOEFL Score Calculator](https://admissionarena.com/tools/toefl-score-calculator)
+<div class="tiles">
+<a class="tile" href="https://admissionarena.com/tools/ielts-band-score-calculator"><b>IELTS Band Score Calculator</b><span>Enter four section scores and see the overall band with the rounding rule applied.</span></a>
+<a class="tile g" href="https://admissionarena.com/tools/english-test-score-converter"><b>English Test Score Converter</b><span>Approximate comparison with other tests. Check what your university accepts.</span></a>
+<a class="tile a" href="https://admissionarena.com/tools/toefl-score-calculator"><b>TOEFL Score Calculator</b><span>Work out a TOEFL total and compare it with IELTS estimates.</span></a>
+</div>
 
 ## Practise by skill
 
-| Skill | Practice | Guide |
-|---|---|---|
-| Writing | [Writing checker](https://admissionarena.com/tools/ielts-writing-checker), [Task 2 checker](https://admissionarena.com/tools/ielts-writing-task-2-checker), [timed Writing test](https://admissionarena.com/tools/ielts-writing-practice-test) | [Academic Task 1 guide](https://admissionarena.com/articles/ielts-writing-task-1-academic) |
-| Reading | [Reading practice](https://admissionarena.com/tools/ielts-reading-practice), [True/False/Not Given drills](https://admissionarena.com/tools/ielts-reading-true-false-not-given-practice), [Matching Headings drills](https://admissionarena.com/tools/ielts-reading-matching-headings-practice) | [Question types explained](https://admissionarena.com/articles/ielts-reading-question-types), [Matching Headings](https://admissionarena.com/articles/ielts-matching-headings) |
-| Listening | [Listening practice](https://admissionarena.com/tools/ielts-listening-practice), [Map labelling drills](https://admissionarena.com/tools/ielts-listening-map-labelling-practice) | |
-| Speaking | [IELTS practice with AI feedback](https://admissionarena.com/ielts) | [Speaking test guide](https://admissionarena.com/articles/ielts-speaking-test-guide) |
+<div class="tiles">
+<a class="tile" href="https://admissionarena.com/tools/ielts-writing-checker"><b>Writing</b><span>Writing checker, Task 2 checker and a timed Writing test.</span></a>
+<a class="tile g" href="https://admissionarena.com/tools/ielts-reading-practice"><b>Reading</b><span>Timed tests plus True/False/Not Given and Matching Headings drills.</span></a>
+<a class="tile a" href="https://admissionarena.com/tools/ielts-listening-practice"><b>Listening</b><span>Question-type practice and map labelling drills.</span></a>
+<a class="tile" href="https://admissionarena.com/ielts"><b>Speaking and AI feedback</b><span>IELTS practice with AI feedback on Writing and Speaking.</span></a>
+</div>
+
+## Guides to read alongside
+
+- [Academic Writing Task 1 guide](https://admissionarena.com/articles/ielts-writing-task-1-academic)
+- [Reading question types explained](https://admissionarena.com/articles/ielts-reading-question-types)
+- [Matching Headings](https://admissionarena.com/articles/ielts-matching-headings)
+- [True/False/Not Given](https://admissionarena.com/articles/ielts-true-false-not-given)
+- [Speaking test guide](https://admissionarena.com/articles/ielts-speaking-test-guide)
 
 ## A simple weekly rhythm
 
